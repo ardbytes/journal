@@ -19,3 +19,18 @@ a real number z. After some math you get the logistic function ( sigmoid
 function ).
 
 Properties of the sigmoid function are ...
+
+More concisely:
+
+> X -> z -> p -> 0 / 1
+
+In words:
+
+Linear equation involving predictors give log-odds. Probability is extracted
+from the log-odds by evaluating the sigmoid function. Probability threshold
+is used to decide the class.
+
+Coefficient of the predictor weighs the impact of unit increase in the
+associated predictor on the odds of success. Value of intercept decides the
+chance of success when all predictors are absent. Value of the intercept
+in a logistic regression model of customer loan default must be ...
