@@ -1,5 +1,3 @@
-[Reference](ml/README.md)
-
 Logistic Regression solves the problem of binary classification using
 probability theory.
 
